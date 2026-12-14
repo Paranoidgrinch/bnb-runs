@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T22:19:01.0829081Z",
+ "generated_utc": "2026-12-13T14:47:17.1086378Z",
  "players": [
   {
    "id": "8ef75b3f4fc7",
@@ -32,6 +32,16 @@
    "last": "2026-12-05T18:23:41.4280725Z"
   },
   {
+   "id": "08d139c2c9fd",
+   "name": "Sandale",
+   "runs": 4,
+   "wins": 1,
+   "enemies": 161,
+   "elites": 25,
+   "bosses": 19,
+   "last": "2026-12-13T14:47:17.1086378Z"
+  },
+  {
    "id": "94c37b2a8fd2",
    "name": "Erster",
    "runs": 2,
@@ -40,16 +50,6 @@
    "elites": 9,
    "bosses": 11,
    "last": "2026-12-12T22:19:01.0829081Z"
-  },
-  {
-   "id": "08d139c2c9fd",
-   "name": "Sandale",
-   "runs": 2,
-   "wins": 0,
-   "enemies": 85,
-   "elites": 12,
-   "bosses": 8,
-   "last": "2026-09-25T15:15:06.7727773Z"
   },
   {
    "id": "f4e9fc8dec0c",
