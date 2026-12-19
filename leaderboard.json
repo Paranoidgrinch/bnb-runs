@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T14:47:17.1086378Z",
+ "generated_utc": "2026-12-19T12:25:44.7448285Z",
  "players": [
   {
    "id": "8ef75b3f4fc7",
@@ -24,12 +24,12 @@
   {
    "id": "283cb495b1a7",
    "name": "Paranoidgrinch",
-   "runs": 5,
+   "runs": 6,
    "wins": 0,
-   "enemies": 70,
-   "elites": 9,
+   "enemies": 80,
+   "elites": 10,
    "bosses": 6,
-   "last": "2026-12-05T18:23:41.4280725Z"
+   "last": "2026-12-19T12:25:44.7448285Z"
   },
   {
    "id": "08d139c2c9fd",
